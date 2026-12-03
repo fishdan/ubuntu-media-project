@@ -1,5 +1,10 @@
 # Progress Log
 
+## 2026-12-03 — Machine check-in hook step
+
+- Added the repo-local MACHINE CHECK-IN HOOK section to `start.ai` (in Session Startup Sequence, before the numbered steps) and copied `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` from `fishdan/fishdan-terraform` main.
+- Spec `0.019-machine-checkin-hook`. Left `0.018` unused because `docs/0.018-dock-favourites-reconcile` already exists on the remote (fully merged). No appliance, install-script, systemd, or secrets change.
+
 ## 2026-11-21 — Spec 011 Steam Desktop Shortcut Restored
 
 - The owner requested a visible Steam shortcut and a reminder of DualSense activation. Steam remained installed, the tracked app launcher matched its installed copy, and no Steam icon existed under `~/Desktop`.
